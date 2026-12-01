@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">AYUSH SHARMA&#39;s GitHub Stats, Rank: B-</title>
-        <desc id="descId">Total Stars Earned: 15, Total Commits  : 1066, Total PRs: 23, Total Issues: 8, Contributed to (last year): 14</desc>
+        <desc id="descId">Total Stars Earned: 15, Total Commits  : 1067, Total PRs: 23, Total Issues: 8, Contributed to (last year): 14</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 159.89879398714385;
+        stroke-dashoffset: 159.88493072011067;
       }
     }
   
